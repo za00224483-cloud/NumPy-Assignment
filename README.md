@@ -27,6 +27,3 @@
   ## Submitted By
   Zain Ali Khan
 - **Program:** BS Artificial Intelligence (BS AI)
-## Submitted By
-
-Zain Ali Khan
